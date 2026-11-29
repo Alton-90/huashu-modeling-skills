@@ -50,3 +50,9 @@ Skill 和项目协作规则采用 [MIT 许可证](LICENSE)。本项目基于 Zhi
     <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Alton-90/huashu-modeling-skills&type=Date" />
   </picture>
 </a>
+
+---
+
+## 致谢
+
+本项目在开发与文档整理过程中得到了 **Codex** 与 **Claude** 的协作支持。
