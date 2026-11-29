@@ -38,3 +38,15 @@
 ## 许可
 
 Skill 和项目协作规则采用 [MIT 许可证](LICENSE)。本项目基于 Zhijun Zhang 的 [MathModeling-skills](https://github.com/zhnnky329/MathModeling-skills)，使用上游文件时请保留原有署名和许可。 [上游许可原文](.codex/skills/LICENSE)
+
+---
+
+## Star 历史
+
+<a href="https://www.star-history.com/#Alton-90/huashu-modeling-skills&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Alton-90/huashu-modeling-skills&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Alton-90/huashu-modeling-skills&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Alton-90/huashu-modeling-skills&type=Date" />
+  </picture>
+</a>
